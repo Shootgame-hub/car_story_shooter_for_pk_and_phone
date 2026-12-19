@@ -1,0 +1,6 @@
+{
+  "name": "Сталевий Конвой",
+  "description": "2D шутер на броньованій машині з турельним кулеметом, різними видами зброї, навичками та прокачкою за рівень.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
